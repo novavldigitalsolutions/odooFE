@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="point_of_sale_custom.ReceiptExtras">
+        <div class="pt-2" style="font-size: 11px;">
+            <div class="d-flex">
+                <span class="fw-bolder">E-NCF:</span>
+                <span t-esc="this.posENcf" class="ms-auto"/>
+            </div>
+            <div class="d-flex">
+                <span class="fw-bolder">Cód. Seguridad:</span>
+                <span t-esc="this.posSecurityCode" class="ms-auto"/>
+            </div>
+            <div class="d-flex">
+                <span class="fw-bolder">Fecha Firma:</span>
+                <span t-esc="this.posDigitalSignatureDate" class="ms-auto"/>
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; margin-top: 8px;">
+                <img t-att-src="'data:image/png;base64,' + this.posFiscalQr" alt="QR Fiscal" style="width: 80px; height: 80px;" />
+            </div>
+        </div>
+    </t>
+</templates>

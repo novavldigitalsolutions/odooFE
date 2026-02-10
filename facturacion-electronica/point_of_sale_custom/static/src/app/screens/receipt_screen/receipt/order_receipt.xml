@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="point_of_sale_custom.OrderReceipt" t-inherit="point_of_sale.OrderReceipt" t-inherit-mode="extension">
+        <!-- Agregar datos del cliente antes del footer -->
+        <xpath expr="//div[contains(@class, 'before-footer')]" position="before">
+            <CustomerData />
+        </xpath>
+        
+        <!-- Agregar información fiscal después del footer -->
+        <xpath expr="//div[contains(@class, 'before-footer')]" position="after">
+            <ReceiptExtras />
+        </xpath>
+    </t>
+</templates>
