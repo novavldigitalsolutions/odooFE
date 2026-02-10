@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="point_of_sale_custom.ProductScreen" t-inherit="point_of_sale.ProductScreen" t-inherit-mode="extension">
+        <!-- Usamos hasclass en lugar de t-attf-class para mayor compatibilidad -->
+        <xpath expr="//div[hasclass('control-buttons')]" position="after">
+            <div class="control-buttons gap-2 w-100 pb-2">
+                <SelectEcfButton />
+            </div>
+        </xpath>
+    </t>
+</templates>
